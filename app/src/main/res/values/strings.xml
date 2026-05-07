@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">LAB 4 - Fragments</string>
+    <string name="welcome_title">Accueil</string>
+    <string name="welcome_action">Explorer</string>
+    <string name="settings_title">Réglages</string>
+    <string name="dashboard_title">Dashboard</string>
+</resources>
